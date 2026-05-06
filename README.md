@@ -1,5 +1,6 @@
 # crosscheck-agent
 
+[![SafeSkill 50/100](https://img.shields.io/badge/SafeSkill-50%2F100_Use%20with%20Caution-orange)](https://safeskill.dev/scan/fxspeiser-crosscheck-agent)
 Confer with multiple LLMs from inside Claude Code. `crosscheck-agent` is a
 compact MCP server that lets Claude ask peers from other model families
 (GPT, Grok, Gemini, Mistral, Groq, DeepSeek) to reason, debate, plan, and
